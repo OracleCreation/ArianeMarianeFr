@@ -707,8 +707,14 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
 @media (max-width:600px){ .tarifs h3.tarif-titre{ font-size:.95rem !important; white-space:normal; padding-bottom:var(--resp,0px) !important; } .tarif-titre span{ display:block; white-space:nowrap; } }
 </style>
 
-</head>
-<body class="" style="">
+<style id="tabletLayerStyle">
+/* Réglages « Tablette » de l'atelier : de 601 à 900 px de large */
+@media (min-width:601px) and (max-width:900px){
+  [style*="--tx"]{ transform:translate(var(--tx,0px), var(--ty,0px)) scale(var(--tscale,1)) !important; }
+  [style*="--tMarginBottom"]{ margin-bottom:var(--tMarginBottom) !important; }
+}
+</style></head>
+<body>
 
 
 
@@ -754,28 +760,28 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
     <div class="individuelles-grid">
       <div class="individuelles-left">
         <ul class="check-list">
-          <li class="" style="transform: translate(-0.2px, -151px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous sentez qu'un changement devient nécessaire dans votre vie.</li>
-          <li class="" style="transform: translate(-0.2px, -151px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous traversez une période de transition, de doute ou de questionnement.</li>
-          <li class="" style="transform: translate(-0.2px, -155px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous avez l'impression de tourner en rond et souhaitez ouvrir de nouvelles pistes.</li>
-          <li class="" style="transform: translate(-0.2px, -161px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous ressentez le besoin de mieux comprendre ce que vous vivez, vos émotions, vos besoins et vos élans.</li>
-          <li class="" style="transform: translate(-0.2px, -164px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous souhaitez avancer vers une vie plus proche de vous-même.</li>
-          <li class="" style="transform: translate(-0.2px, -166px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left; margin-left: 0px; margin-right: auto;">Vous êtes artiste ou créatif·ve et avez envie de retrouver votre élan, votre liberté ou votre voix créative.</li>
+          <li style="transform: translate(-0.2px, -151px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous sentez qu'un changement devient nécessaire dans votre vie.</li>
+          <li style="transform: translate(-0.2px, -151px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous traversez une période de transition, de doute ou de questionnement.</li>
+          <li style="transform: translate(-0.2px, -155px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous avez l'impression de tourner en rond et souhaitez ouvrir de nouvelles pistes.</li>
+          <li style="transform: translate(-0.2px, -161px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous ressentez le besoin de mieux comprendre ce que vous vivez, vos émotions, vos besoins et vos élans.</li>
+          <li style="transform: translate(-0.2px, -164px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Vous souhaitez avancer vers une vie plus proche de vous-même.</li>
+          <li style="transform: translate(-0.2px, -166px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left; margin-left: 0px; margin-right: auto;">Vous êtes artiste ou créatif·ve et avez envie de retrouver votre élan, votre liberté ou votre voix créative.</li>
         </ul>
 
-        <p class="" style="transform: translate(181px, -294px) scale(1); position: relative; z-index: 30;"><a href="contact.html" class="btn btn-contact-1" style="transform: translate(15.7px, 128px) scale(1); --mx: 0px; --my: -80px; --mscale: 1;">Contact</a><a href="contact.html" class="btn btn-contact-2" style="transform: translate(404.5px, 1168px) scale(1); --mx: 0px; --my: 0px; --mscale: 1;">Contact</a><a href="stages.html" class="btn btn-ateliers" style="transform: translate(208.4px, 1976px) scale(1); --mx: 0px; --my: 0px; --mscale: 1;">Découvrez les ateliers à venir</a></p>
+        <p style="transform: translate(181px, -294px) scale(1); position: relative; z-index: 30;"><a href="contact.html" class="btn btn-contact-1" style="transform: translate(15.7px, 128px) scale(1); --mx: 0px; --my: -80px; --mscale: 1;">Contact</a><a href="contact.html" class="btn btn-contact-2" style="transform: translate(404.5px, 1168px) scale(1); --mx: 0px; --my: 0px; --mscale: 1;">Contact</a><a href="stages.html" class="btn btn-ateliers" style="transform: translate(208.4px, 1976px) scale(1); --mx: 0px; --my: 0px; --mscale: 1;">Découvrez les ateliers à venir</a></p>
 
         <div class="reservation">
           <h4 class="label-pink" style="transform: translate(-4px, -156px) scale(1); color: rgb(0, 0, 0); --mx: 0px; --my: -48px; --mscale: 1; text-align: left; margin-left: 0px; margin-right: auto;">RÉSERVEZ UN PREMIER ÉCHANGE GRATUIT ET SANS ENGAGEMENT.</h4>
-          <p class="" style="transform: translate(-4px, -157px) scale(1); --mx: 0px; --my: -48px; --mscale: 1; text-align: left;">Je vous propose un entretien téléphonique d'environ 20 minutes pour faire connaissance et voir ce qui pourrait vous soutenir au mieux.</p>
-          <p class="" style="transform: translate(-4px, -171px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;"><strong>Une offre entièrement gratuite et sans engagement.</strong></p>
+          <p style="transform: translate(-4px, -157px) scale(1); --mx: 0px; --my: -48px; --mscale: 1; text-align: left;">Je vous propose un entretien téléphonique d'environ 20 minutes pour faire connaissance et voir ce qui pourrait vous soutenir au mieux.</p>
+          <p style="transform: translate(-4px, -171px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;"><strong>Une offre entièrement gratuite et sans engagement.</strong></p>
         </div>
 
         <img class="figure-illustration" src="images/illustration-figure-gestalt.png" alt="Illustration au trait d'une figure féminine en mouvement, style Art &amp; Gestalt" style="transform: translate(-2px, -114px) scale(1.15); --mx: 0px; --my: -64px; --mscale: 1;">
       </div>
 
       <div class="individuelles-right">
-        <img src="images/photo-laptop.jpg" alt="Ariane Mariane en séance individuelle en ligne, ordinateur portable dans son atelier" class="" style="transform: translate(-5px, -224px) scale(0.85); --mx: 0px; --my: -24px; --mscale: 1;">
-        <p class="citation" style="transform: translate(-5px, -257px) scale(1); color: rgb(239, 40, 149); --mx: 0px; --my: -32px; --mscale: 1; text-align: center;">« Grandir, c'est intégrer ce que l'on vit, plutôt que se conformer à ce que l'on attend de nous. »
+        <img src="images/photo-laptop.jpg" alt="Ariane Mariane en séance individuelle en ligne, ordinateur portable dans son atelier" style="transform: translate(-5px, -224px) scale(0.85); --mx: 0px; --my: -24px; --mscale: 1;">
+        <p class="citation" style="transform: translate(35px, -265px) scale(1); color: rgb(239, 40, 149); --mx: 0px; --my: -32px; --mscale: 1; text-align: left; margin-left: 0px; margin-right: auto; font-size: 14.744px !important; max-width: 440px;">« Grandir, c'est intégrer ce que l'on vit, plutôt que se conformer à ce que l'on attend de nous. »
           <span class="auteur" style="margin-left: auto; margin-right: 0px; text-align: right; transform: translate(0px, 0px) scale(1); color: rgb(239, 40, 149);">— Erving Polster</span>
           <span class="trad" style="margin-left: auto; margin-right: 0px; text-align: right;">(Traduction libre)</span>
         </p>
@@ -790,15 +796,15 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
           </div>
           <div class="ligne">
             <span class="lbl" style="transform: translate(-76.7px, -13px) scale(1); --mx: 0px; --my: -64px; --mscale: 1; text-align: left;">Prix : 70€ la séance</span><span class="lbl" style="transform: translate(-221px, -49px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">Durée : 50 minutes</span>
-            <p class="" style="transform: translate(-76.7px, -16px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">(Tarif ajustable pour les étudiant·es, les demandeur·ses d'emploi et les personnes rencontrant des difficultés financières.)</p>
+            <p style="transform: translate(-76.7px, -16px) scale(1); --mx: 0px; --my: -56px; --mscale: 1; text-align: left;">(Tarif ajustable pour les étudiant·es, les demandeur·ses d'emploi et les personnes rencontrant des difficultés financières.)</p>
           </div>
           <div class="ligne">
             <span class="lbl" style="transform: translate(-76.7px, -27px) scale(1); --mx: 0px; --my: -64px; --mscale: 1; text-align: left;">Rythme des séances :</span>
-            <p class="" style="transform: translate(-76.7px, -32px) scale(1); --mx: 0px; --my: -64px; --mscale: 1; text-align: left;">Hebdomadaire ou tous les 15 jours, selon vos besoins et disponibilités.</p>
+            <p style="transform: translate(-76.7px, -32px) scale(1); --mx: 0px; --my: -64px; --mscale: 1; text-align: left;">Hebdomadaire ou tous les 15 jours, selon vos besoins et disponibilités.</p>
           </div>
           <div class="ligne">
             <span class="lbl" style="transform: translate(-76.7px, -38px) scale(1); --mx: 0px; --my: -64px; --mscale: 1; text-align: left;">Annulation :</span>
-            <p class="" style="transform: translate(-76.7px, -48px) scale(1); --mx: 0px; --my: -64px; --mscale: 1; text-align: left;">Merci de me prévenir au plus tard 48 heures à l'avance. En cas d'annulation tardive, la séance sera due intégralement.</p>
+            <p style="transform: translate(-76.7px, -48px) scale(1); --mx: 0px; --my: -64px; --mscale: 1; text-align: left;">Merci de me prévenir au plus tard 48 heures à l'avance. En cas d'annulation tardive, la séance sera due intégralement.</p>
           </div>
         </div>
       </div>
@@ -825,11 +831,11 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
 
           <div class="ligne">
             <span class="lbl" style="transform: translate(503.3px, 247px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">Durée selon la taille du groupe :</span>
-            <p class="" style="transform: translate(503.3px, 241px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">4 personnes : 2h<br>6 personnes : 2h30</p>
+            <p style="transform: translate(503.3px, 241px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">4 personnes : 2h<br>6 personnes : 2h30</p>
           </div>
           <div class="ligne">
             <span class="lbl" style="transform: translate(503.3px, 233px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">Prix : 45 € par personne et par séance</span>
-            <p class="" style="transform: translate(503.3px, 230px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">Un engagement sur 6 séances consécutives est demandé afin de permettre au groupe de se constituer et au travail de s'inscrire dans la durée.</p>
+            <p style="transform: translate(503.3px, 230px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">Un engagement sur 6 séances consécutives est demandé afin de permettre au groupe de se constituer et au travail de s'inscrire dans la durée.</p>
           </div>
           <div class="ligne">
             <span class="lbl" style="transform: translate(503.3px, 218px) scale(1); --mx: 0px; --my: -120px; --mscale: 1; text-align: left;">Rythme des séances : une séance par mois.</span>
@@ -837,7 +843,7 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
           </div>
           <div class="ligne">
             <span class="lbl" style="transform: translate(503.3px, 206px) scale(1); --mx: 0px; --my: -128px; --mscale: 1; text-align: left;">Annulation :</span>
-            <p class="" style="transform: translate(503.3px, 202px) scale(1); --mx: 0px; --my: -128px; --mscale: 1; text-align: left;">L'engagement se fait sur un cycle de 6 séances. En cas d'absence ou d'annulation, la séance est due.</p><p class="" style="transform: translate(503.3px, 282px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; margin-left: 0px; margin-right: auto; text-align: left; max-width: 640px;">Je facilite ponctuellement des ateliers intensifs pour explorer des thématiques universelles qui nous traversent tous.tes et qui peuvent prendre des formes différentes selon nos histoires et nos moments de vie.</p>
+            <p style="transform: translate(503.3px, 202px) scale(1); --mx: 0px; --my: -128px; --mscale: 1; text-align: left;">L'engagement se fait sur un cycle de 6 séances. En cas d'absence ou d'annulation, la séance est due.</p><p style="transform: translate(503.3px, 282px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; margin-left: 0px; margin-right: auto; text-align: left; max-width: 640px;">Je facilite ponctuellement des ateliers intensifs pour explorer des thématiques universelles qui nous traversent tous.tes et qui peuvent prendre des formes différentes selon nos histoires et nos moments de vie.</p>
 <a href="stages.html" class="btn btn-ateliers-mobile" style="transform: translate(0px, 0px) scale(1); --mx: 0px; --my: -96px; --mscale: 1;">Découvrez les ateliers à venir</a>
           </div>
 
@@ -850,7 +856,7 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
         
 
         <h3 class="label-pink" style="transform: translate(-76.7px, -251px) scale(1); --mx: 0px; --my: -104px; --mscale: 1; text-align: left;">Les rencontres mensuelles</h3>
-        <p class="" style="transform: translate(-76.7px, -268px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">Rejoignez un groupe de femmes qui se retrouve chaque mois, dans un cadre chaleureux et bienveillant, pour explorer ensemble des thèmes de vie qui nous concernent toutes.&nbsp;À travers les échanges, la créativité et une attention particulière à ce qui se vit ici et maintenant, nous ouvrons un espace de rencontre authentique, de partage et d'inspiration.&nbsp;Un temps pour se déposer, créer du lien, laisser émerger de nouvelles idées et repartir avec un regard différent sur soi et sur la vie.<br></p>
+        <p style="transform: translate(-76.7px, -268px) scale(1); --mx: 0px; --my: -112px; --mscale: 1; text-align: left;">Rejoignez un groupe de femmes qui se retrouve chaque mois, dans un cadre chaleureux et bienveillant, pour explorer ensemble des thèmes de vie qui nous concernent toutes.&nbsp;À travers les échanges, la créativité et une attention particulière à ce qui se vit ici et maintenant, nous ouvrons un espace de rencontre authentique, de partage et d'inspiration.&nbsp;Un temps pour se déposer, créer du lien, laisser émerger de nouvelles idées et repartir avec un regard différent sur soi et sur la vie.<br></p>
         <a href="contact.html" class="btn btn-contact-mobile" style="transform: translate(0px, 0px) scale(1); --mx: 0px; --my: -96px; --mscale: 1;">Contact</a>
         
         
@@ -874,14 +880,14 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
 
     <div class="traversees-grid">
       <div class="traversees-photo">
-        <img src="images/photo-textile-artventure.png" alt="Œuvre textile feutrée et cousue, assemblage coloré évoquant des façades de maisons" class="" style="transform: translate(-28px, -465px) scale(0.9); --mx: 0px; --my: 24px; --mscale: 0.85;">
+        <img src="images/photo-textile-artventure.png" alt="Œuvre textile feutrée et cousue, assemblage coloré évoquant des façades de maisons" style="transform: translate(-28px, -465px) scale(0.9); --mx: 0px; --my: 24px; --mscale: 0.85;">
       </div>
       <div class="traversees-text">
         
         
         
         
-        <p class="" style="transform: translate(19px, -524px) scale(1); margin-left: auto; margin-right: auto; text-align: center;"></p>
+        <p style="transform: translate(19px, -524px) scale(1); margin-left: auto; margin-right: auto; text-align: center;"></p>
       </div>
     </div>
   </div>
@@ -893,15 +899,15 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
     <div class="org-grid">
       <div class="org-content">
         <div class="bloc">
-          <h3 class="" style="transform: translate(-2.4px, -457px) scale(1); --mx: 0px; --my: 0px; --mscale: 1; text-align: left;">Organisation et déroulement des séances</h3>
-          <p class="" style="transform: translate(-2.4px, -449px) scale(1); color: rgb(0, 0, 0); --mx: 0px; --my: 0px; --mscale: 1; text-align: left;">Les séances se déroulent en <strong>visioconférence</strong>, dans un espace confidentiel et bienveillant. Vous recevez environ 24 h avant la séance un lien de connexion.<br><br>Assurez-vous d’être installé·e confortablement dans un espace calme, où vous ne risquez pas d’être dérangé·e.<br><br>Pour les explorations artistiques, je vous ferai parvenir une petite liste de matériel simple : papier, stylo, ciseaux, papier à découper et éventuellement quelques couleurs.<br><br>Au début de chaque séance, je vous proposerai un <strong>petit rituel</strong> pour vous permettre d’arriver pleinement et de vous connecter à vous-même.<br><br><strong>Ensemble nous explorerons ce qui est présent pour vous à travers des expérimentations artistiques, dialogales et psychocorporelles.</strong></p>
+          <h3 style="transform: translate(-2.4px, -457px) scale(1); --mx: 0px; --my: 0px; --mscale: 1; text-align: left;">Organisation et déroulement des séances</h3>
+          <p style="transform: translate(-2.4px, -449px) scale(1); color: rgb(0, 0, 0); --mx: 0px; --my: 0px; --mscale: 1; text-align: left;">Les séances se déroulent en <strong>visioconférence</strong>, dans un espace confidentiel et bienveillant. Vous recevez environ 24 h avant la séance un lien de connexion.<br><br>Assurez-vous d’être installé·e confortablement dans un espace calme, où vous ne risquez pas d’être dérangé·e.<br><br>Pour les explorations artistiques, je vous ferai parvenir une petite liste de matériel simple : papier, stylo, ciseaux, papier à découper et éventuellement quelques couleurs.<br><br>Au début de chaque séance, je vous proposerai un <strong>petit rituel</strong> pour vous permettre d’arriver pleinement et de vous connecter à vous-même.<br><br><strong>Ensemble nous explorerons ce qui est présent pour vous à travers des expérimentations artistiques, dialogales et psychocorporelles.</strong></p>
           
           
           
         </div>
 
         <div class="bloc">
-          <h3 class="" style="transform: translate(-2.4px, -445px) scale(1); --mx: 0px; --my: 0px; --mscale: 1; margin-left: 0px; margin-right: auto; text-align: left;">ART &amp; Gestalt en groupe : une autre expérience de soi</h3>
+          <h3 style="transform: translate(-2.4px, -445px) scale(1); --mx: 0px; --my: 0px; --mscale: 1; margin-left: 0px; margin-right: auto; text-align: left;">ART &amp; Gestalt en groupe : une autre expérience de soi</h3>
           <p class="wide-text" style="transform: translate(-2.4px, -443px) scale(1); color: rgb(0, 0, 0); --mx: 0px; --my: 0px; --mscale: 1; text-align: left;">Les séances d'Art &amp; Gestalt en groupe apportent une dimension particulière&nbsp;: la présence des autres devient un espace de rencontre, d'expérimentation et de découverte de soi.<br><br><strong>Le groupe permet d'explorer ce qui se joue dans la relation, d'expérimenter de nouvelles façons d'être en contact et de bénéficier de la richesse des regards et des expériences de chacun·e.<br><br></strong>Pour les groupes continus, j'accueille entre 4 et 6 personnes. La durée des séances s'adapte à la taille du groupe, de 2&nbsp;h à 2&nbsp;h&nbsp;30, afin de laisser à chacun·e suffisamment d'espace pour être pleinement présent·e, s'exprimer et être accompagné·e.<br><br>La taille des groupes lors des ateliers ponctuels varie et est précisée dans la présentation de chaque proposition.<br><br><strong></strong></p>
           
           
@@ -909,7 +915,7 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
       </div>
 
       <div class="org-illustration">
-        <img src="images/illustration-racines-gestalt.png" alt="Illustration au trait Art &amp; Gestalt, une silhouette dont la chevelure se prolonge en un réseau de racines" class="" style="transform: translate(19px, -441px) scale(1.25); --mx: 0px; --my: 536px; --mscale: 1;">
+        <img src="images/illustration-racines-gestalt.png" alt="Illustration au trait Art &amp; Gestalt, une silhouette dont la chevelure se prolonge en un réseau de racines" style="transform: translate(19px, -441px) scale(1.25); --mx: 0px; --my: 536px; --mscale: 1;">
       </div>
     </div>
   </div>
@@ -935,7 +941,7 @@ html.ps.ps-zoom{ overflow-x:auto !important; }
 
 
 
-<img src="images/photo-visio-groupe.png" alt="" class="" style="position: absolute; top: 1789.25px; left: calc(50% - 130px); width: 260px; transform: translate(-413px, 287px) scale(1.8);">
+<img src="images/photo-visio-groupe.png" alt="" style="position: absolute; top: 1789.25px; left: calc(50% - 130px); width: 260px; transform: translate(-413px, 287px) scale(1.8);">
 
 <script id="siteHeaderScript">
 (function(){
