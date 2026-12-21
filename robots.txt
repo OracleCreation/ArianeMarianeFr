@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arianemariane.fr/sitemap.xml
